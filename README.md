@@ -4,6 +4,42 @@ Painel acadêmico interativo que acompanha a execução financeira das emendas p
 
 **[Abrir o painel](https://samuel-athr.github.io/observatorio-emendas-univag/)** · **[Explorar o primeiro pagamento](https://samuel-athr.github.io/observatorio-emendas-univag/#chance)**
 
+## Projeto de extensão
+
+O Observatório foi desenvolvido no Centro Universitário de Várzea Grande (UNIVAG), no **Projeto Extensionista Integrador VI – Implementação de Inteligência de Negócios**, turma **ENS241AM**, no segundo semestre de 2026. O Termo de Parceria e Compromisso de Extensão (Anexo I), datado de 22 de outubro de 2026, apresenta a proposta **Da Emenda ao Resultado**.
+
+**Equipe extensionista:** João Vitor da Silva Costa, José Bento Abreu da Cruz e Samuel Arthur de Marques Ferreira. **Orientação:** Prof. Germano Manente Neto. A identificação da equipe e do orientador segue o Anexo I.
+
+A demanda surgiu de duas perguntas de interesse público: quanto do valor empenhado chega a ser pago e quanto tempo leva até o primeiro pagamento? O termo propõe estudar Cuiabá e Várzea Grande em relação a Mato Grosso e ao Brasil. No painel publicado, o filtro **UF de aplicação → MT** permite comparar o estado com o conjunto nacional. A cobertura documental da entrega vai de 2020 a 2026, dentro do horizonte de 2014 a 2026 previsto para o diagnóstico inicial.
+
+### Escopo e requisitos
+
+O Anexo 2 denomina o projeto **Sistema de Inteligência de Negócios e Análise de Dados de Emendas Parlamentares**. O diagnóstico começou pelo arquivo consolidado de emendas do Portal da Transparência. A equipe identificou três cuidados antes de calcular os indicadores: preservar a acentuação na leitura dos CSV, interpretar os separadores monetários brasileiros e tratar os campos vazios. A análise do tempo até o pagamento também utiliza documentos de despesa com datas e fases de execução.
+
+| Requisito do Anexo 2 | Aplicação no projeto |
+| --- | --- |
+| RF01 · Importação e tratamento | Carregar os arquivos, normalizar colunas, converter valores e tratar nulos. |
+| RF02 · Modelagem dimensional | Relacionar tabelas de fatos e dimensões para consultar execução, autoria e destino dos recursos. |
+| RF03 · Visualização de indicadores | Exibir empenhado, liquidado e pago. O escopo cita estado, partido ou autor. Na versão web, há filtro por UF e análise por autor. |
+| RNF01 · Desempenho | Preparar os agregados na Gold e na exportação para que o navegador consiga aplicar filtros localmente. |
+| RNF02 · Usabilidade | Apresentar nomes legíveis, unidades, filtros e explicações de leitura para cidadãos, gestores e analistas. |
+
+### Responsabilidades e carga horária
+
+O Anexo I atribui à UNIVAG a orientação e a avaliação acadêmica. Aos estudantes cabem a execução das atividades de campo e o cuidado com as informações recebidas. À entidade parceira cabem o apoio ao diagnóstico, a validação da frequência e a avaliação do impacto social. O termo prevê **18 horas de orientação e mentoria** e **pelo menos 32 horas de campo autônomo**.
+
+O Anexo 2 apresenta uma **estimativa de 120 horas para o projeto**, distribuídas pelas fases abaixo. Essa estimativa descreve o planejamento do trabalho. A comprovação da frequência de campo é tratada separadamente no termo.
+
+| Fase | Horas estimadas |
+| --- | ---: |
+| Concepção e planejamento | 10 |
+| Diagnóstico e análise exploratória | 15 |
+| Engenharia de dados e ETL | 30 |
+| Desenvolvimento e visualização em BI | 35 |
+| Validação e testes | 10 |
+| Documentação e fechamento | 20 |
+| **Total** | **120** |
+
 ## Como explorar
 
 | Página | O que permite analisar |
