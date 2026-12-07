@@ -1,0 +1,194 @@
+{
+  "emenda": [
+    [
+      "E01",
+      "ERRO",
+      "Valor monetário não numérico",
+      "vl_empenhado IS NULL OR vl_liquidado IS NULL OR vl_pago IS NULL"
+    ],
+    [
+      "E02",
+      "ERRO",
+      "Valor monetário negativo (empenhado/liquidado/pago)",
+      "vl_empenhado < 0 OR vl_liquidado < 0 OR vl_pago < 0"
+    ],
+    [
+      "E03",
+      "ERRO",
+      "Ano da emenda fora de 2014–2026",
+      "ano_emenda IS NULL OR ano_emenda NOT BETWEEN 2014 AND 2026"
+    ],
+    [
+      "E04",
+      "AVISO",
+      "Liquidado maior que empenhado",
+      "vl_liquidado > vl_empenhado + 0.01"
+    ],
+    [
+      "E05",
+      "AVISO",
+      "Pago maior que liquidado",
+      "vl_pago > vl_liquidado + 0.01"
+    ],
+    [
+      "E06",
+      "AVISO",
+      "Emenda sem código (não liga às demais bases)",
+      "cod_emenda IS NULL"
+    ],
+    [
+      "E07",
+      "AVISO",
+      "Sem autor identificado",
+      "autor IS NULL"
+    ],
+    [
+      "E08",
+      "AVISO",
+      "Sem município IBGE",
+      "cod_municipio_ibge IS NULL"
+    ]
+  ],
+  "documento": [
+    [
+      "D01",
+      "ERRO",
+      "Data do documento inválida",
+      "data_documento IS NULL"
+    ],
+    [
+      "D02",
+      "ERRO",
+      "Fase da despesa fora de Empenho/Liquidação/Pagamento",
+      "fase NOT IN ('Empenho','Liquidação','Pagamento')"
+    ],
+    [
+      "D03",
+      "ERRO",
+      "Valor monetário não numérico",
+      "vl_empenhado IS NULL OR vl_pago IS NULL"
+    ],
+    [
+      "D04",
+      "AVISO",
+      "Pagamento negativo (estorno/reversão)",
+      "fase = 'Pagamento' AND vl_pago < 0"
+    ],
+    [
+      "D05",
+      "AVISO",
+      "Data fora do ano do arquivo",
+      "year(data_documento) <> ano_arquivo"
+    ],
+    [
+      "D06",
+      "AVISO",
+      "Documento sem código de emenda",
+      "cod_emenda IS NULL"
+    ],
+    [
+      "D07",
+      "AVISO",
+      "Favorecido sem código",
+      "cod_favorecido IS NULL"
+    ],
+    [
+      "D08",
+      "AVISO",
+      "Linha idêntica repetida (provável item do mesmo documento; mantida)",
+      "ocorrencia > 1"
+    ]
+  ],
+  "parceria": [
+    [
+      "P01",
+      "ERRO",
+      "Datas de execução inválidas",
+      "dt_inicio IS NULL OR dt_fim IS NULL"
+    ],
+    [
+      "P02",
+      "ERRO",
+      "Fim anterior ao início",
+      "dt_fim < dt_inicio"
+    ],
+    [
+      "P03",
+      "ERRO",
+      "Valor da parceria inválido ou não positivo",
+      "vl_parceria IS NULL OR vl_parceria <= 0"
+    ],
+    [
+      "P04",
+      "AVISO",
+      "Parceria inativa",
+      "situacao = 'Inativa'"
+    ],
+    [
+      "P05",
+      "AVISO",
+      "Sem código de emenda",
+      "cod_emenda IS NULL"
+    ]
+  ],
+  "plano_te": [
+    [
+      "T01",
+      "ERRO",
+      "Valor do plano inválido",
+      "vl_plano IS NULL OR vl_plano < 0"
+    ],
+    [
+      "T02",
+      "ERRO",
+      "Situação do plano ausente",
+      "situacao_plano IS NULL"
+    ],
+    [
+      "T03",
+      "AVISO",
+      "Sem código de emenda",
+      "cod_emenda IS NULL"
+    ]
+  ],
+  "convenio": [
+    [
+      "C01",
+      "ERRO",
+      "Data de publicação inválida",
+      "dt_publicacao IS NULL"
+    ],
+    [
+      "C02",
+      "ERRO",
+      "Valor do convênio inválido",
+      "vl_convenio IS NULL OR vl_convenio < 0"
+    ],
+    [
+      "C03",
+      "AVISO",
+      "Sem código de emenda",
+      "cod_emenda IS NULL"
+    ]
+  ],
+  "apoiamento": [
+    [
+      "A01",
+      "ERRO",
+      "Data do apoio inválida",
+      "dt_apoio IS NULL"
+    ],
+    [
+      "A02",
+      "ERRO",
+      "Valores monetários inválidos",
+      "vl_empenhado IS NULL OR vl_pago IS NULL"
+    ],
+    [
+      "A03",
+      "AVISO",
+      "Apoio retirado",
+      "dt_retirada_apoio IS NOT NULL"
+    ]
+  ]
+}

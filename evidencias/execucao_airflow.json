@@ -1,0 +1,183 @@
+{
+  "dag": "emendas_lakehouse",
+  "run_id": "historico_2020_entrega_01",
+  "estado": "success",
+  "inicio": "2026-12-03 04:21:42.813397+00:00",
+  "fim": "2026-12-03 04:50:14.963538+00:00",
+  "tarefas": [
+    {
+      "nome": "extrair_zips",
+      "estado": "success",
+      "inicio": "2026-12-03 00:06:10.817238+00:00",
+      "fim": "2026-12-03 00:07:09.314583+00:00"
+    },
+    {
+      "nome": "bronze_emendas",
+      "estado": "success",
+      "inicio": "2026-12-03 00:07:18.441963+00:00",
+      "fim": "2026-12-03 00:07:43.663630+00:00"
+    },
+    {
+      "nome": "bronze_documentos",
+      "estado": "success",
+      "inicio": "2026-12-03 00:07:49.730413+00:00",
+      "fim": "2026-12-03 00:09:30.101793+00:00"
+    },
+    {
+      "nome": "bronze_parcerias",
+      "estado": "success",
+      "inicio": "2026-12-03 00:09:37.972734+00:00",
+      "fim": "2026-12-03 00:09:55.359929+00:00"
+    },
+    {
+      "nome": "bronze_plano_transf_esp",
+      "estado": "success",
+      "inicio": "2026-12-03 00:10:00.616385+00:00",
+      "fim": "2026-12-03 00:10:15.691950+00:00"
+    },
+    {
+      "nome": "bronze_convenios",
+      "estado": "success",
+      "inicio": "2026-12-03 00:10:20.974726+00:00",
+      "fim": "2026-12-03 00:10:38.647706+00:00"
+    },
+    {
+      "nome": "bronze_apoiamento",
+      "estado": "success",
+      "inicio": "2026-12-03 00:10:43.857606+00:00",
+      "fim": "2026-12-03 00:11:04.078688+00:00"
+    },
+    {
+      "nome": "bronze_plano_parcerias",
+      "estado": "success",
+      "inicio": "2026-12-03 00:11:10.129266+00:00",
+      "fim": "2026-12-03 00:11:29.426489+00:00"
+    },
+    {
+      "nome": "bronze_por_favorecido",
+      "estado": "success",
+      "inicio": "2026-12-03 00:11:35.562470+00:00",
+      "fim": "2026-12-03 00:12:06.518337+00:00"
+    },
+    {
+      "nome": "silver_emenda",
+      "estado": "success",
+      "inicio": "2026-12-03 00:12:12.423863+00:00",
+      "fim": "2026-12-03 00:12:42.719507+00:00"
+    },
+    {
+      "nome": "silver_documento",
+      "estado": "success",
+      "inicio": "2026-12-03 00:12:48.935227+00:00",
+      "fim": "2026-12-03 00:18:39.993010+00:00"
+    },
+    {
+      "nome": "silver_parceria",
+      "estado": "success",
+      "inicio": "2026-12-03 00:18:55.572679+00:00",
+      "fim": "2026-12-03 00:19:23.048048+00:00"
+    },
+    {
+      "nome": "silver_plano_te",
+      "estado": "success",
+      "inicio": "2026-12-03 00:19:29.471405+00:00",
+      "fim": "2026-12-03 00:19:49.009385+00:00"
+    },
+    {
+      "nome": "silver_convenio",
+      "estado": "success",
+      "inicio": "2026-12-03 00:19:53.073267+00:00",
+      "fim": "2026-12-03 00:20:12.418450+00:00"
+    },
+    {
+      "nome": "silver_apoiamento",
+      "estado": "success",
+      "inicio": "2026-12-03 00:20:17.053497+00:00",
+      "fim": "2026-12-03 00:20:38.248436+00:00"
+    },
+    {
+      "nome": "gate_qualidade",
+      "estado": "success",
+      "inicio": "2026-12-03 00:20:43.719043+00:00",
+      "fim": "2026-12-03 00:21:11.462432+00:00"
+    },
+    {
+      "nome": "gold_parametros",
+      "estado": "success",
+      "inicio": "2026-12-03 00:21:16.984495+00:00",
+      "fim": "2026-12-03 00:21:32.555149+00:00"
+    },
+    {
+      "nome": "gold_dim_uf",
+      "estado": "success",
+      "inicio": "2026-12-03 00:21:36.635747+00:00",
+      "fim": "2026-12-03 00:21:51.740328+00:00"
+    },
+    {
+      "nome": "gold_dim_calendario",
+      "estado": "success",
+      "inicio": "2026-12-03 00:21:55.856471+00:00",
+      "fim": "2026-12-03 00:22:08.211257+00:00"
+    },
+    {
+      "nome": "gold_dim_emenda",
+      "estado": "success",
+      "inicio": "2026-12-03 00:22:10.687784+00:00",
+      "fim": "2026-12-03 00:22:31.379236+00:00"
+    },
+    {
+      "nome": "gold_fato_execucao",
+      "estado": "success",
+      "inicio": "2026-12-03 00:22:34.799338+00:00",
+      "fim": "2026-12-03 00:22:48.379678+00:00"
+    },
+    {
+      "nome": "gold_fato_documento",
+      "estado": "success",
+      "inicio": "2026-12-03 00:22:50.841314+00:00",
+      "fim": "2026-12-03 00:23:28.224040+00:00"
+    },
+    {
+      "nome": "gold_fato_emenda_prazo",
+      "estado": "success",
+      "inicio": "2026-12-03 00:23:32.778930+00:00",
+      "fim": "2026-12-03 00:24:02.106909+00:00"
+    },
+    {
+      "nome": "gold_coorte_curva",
+      "estado": "success",
+      "inicio": "2026-12-03 00:24:07.441176+00:00",
+      "fim": "2026-12-03 00:24:46.182328+00:00"
+    },
+    {
+      "nome": "gold_fato_plano_te",
+      "estado": "success",
+      "inicio": "2026-12-03 00:25:02.897268+00:00",
+      "fim": "2026-12-03 00:25:34.582525+00:00"
+    },
+    {
+      "nome": "gold_fato_parceria",
+      "estado": "success",
+      "inicio": "2026-12-03 00:25:40.718692+00:00",
+      "fim": "2026-12-03 00:26:05.345576+00:00"
+    },
+    {
+      "nome": "gold_fato_apoio",
+      "estado": "success",
+      "inicio": "2026-12-03 00:26:12.007918+00:00",
+      "fim": "2026-12-03 00:26:37.454558+00:00"
+    },
+    {
+      "nome": "exportar_parquet",
+      "estado": "success",
+      "inicio": "2026-12-03 00:26:44.280821+00:00",
+      "fim": "2026-12-03 00:28:17.558866+00:00"
+    },
+    {
+      "nome": "reconciliar_e_publicar",
+      "estado": "success",
+      "inicio": "2026-12-03 04:21:47.511855+00:00",
+      "fim": "2026-12-03 04:49:44.543319+00:00"
+    }
+  ]
+}

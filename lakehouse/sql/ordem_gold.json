@@ -1,0 +1,13 @@
+[
+  "parametros",
+  "dim_uf",
+  "dim_calendario",
+  "dim_emenda",
+  "fato_execucao",
+  "fato_documento",
+  "fato_emenda_prazo",
+  "coorte_curva",
+  "fato_plano_te",
+  "fato_parceria",
+  "fato_apoio"
+]

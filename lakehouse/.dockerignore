@@ -1,0 +1,3 @@
+resultado/
+*.log
+**/__pycache__/

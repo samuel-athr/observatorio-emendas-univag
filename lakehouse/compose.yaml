@@ -1,0 +1,16 @@
+name: pei-emendas
+services:
+  airflow:
+    build: .
+    environment:
+      AIRFLOW_HOME: /lake/airflow
+      PYTHONUNBUFFERED: "1"
+    volumes:
+      - .:/project:ro
+      - "../Emendas dados:/input:ro"
+      - "../Mais recente/files/parquet_gold/parquet_gold:/reference:ro"
+      - "./resultado:/output"
+      - dados:/lake
+    command: ["bash", "-ec", "airflow db migrate && python /project/dags/emendas.py"]
+volumes:
+  dados:

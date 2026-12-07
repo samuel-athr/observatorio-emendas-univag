@@ -1,0 +1,568 @@
+{
+  "run_id": "historico_2020_entrega_01",
+  "lote": "006a2117bc04ed96e87b",
+  "tabelas": {
+    "parametros": {
+      "linhas": 1,
+      "a_mais": 0,
+      "a_menos": 0
+    },
+    "dim_uf": {
+      "linhas": 28,
+      "a_mais": 0,
+      "a_menos": 0
+    },
+    "dim_calendario": {
+      "linhas": 2922,
+      "a_mais": 0,
+      "a_menos": 0
+    },
+    "dim_emenda": {
+      "linhas": 95032,
+      "a_mais": 0,
+      "a_menos": 0
+    },
+    "fato_execucao": {
+      "linhas": 94929,
+      "a_mais": 0,
+      "a_menos": 0
+    },
+    "fato_documento": {
+      "linhas": 3606728,
+      "a_mais": 0,
+      "a_menos": 0
+    },
+    "fato_emenda_prazo": {
+      "linhas": 59761,
+      "a_mais": 0,
+      "a_menos": 0
+    },
+    "coorte_curva": {
+      "linhas": 250,
+      "a_mais": 0,
+      "a_menos": 0
+    },
+    "fato_plano_te": {
+      "linhas": 58990,
+      "a_mais": 0,
+      "a_menos": 0
+    },
+    "fato_parceria": {
+      "linhas": 86176,
+      "a_mais": 0,
+      "a_menos": 0
+    },
+    "fato_apoio": {
+      "linhas": 106440,
+      "a_mais": 0,
+      "a_menos": 0
+    },
+    "qualidade_regras": {
+      "linhas": 35,
+      "a_mais": 0,
+      "a_menos": 0
+    }
+  },
+  "metricas": {
+    "financeiro": {
+      "empenhado": "265279914079.84",
+      "liquidado": "165458818599.48",
+      "pago_total": "223397941206.69",
+      "saldo": "41881972873.15",
+      "execucao_pct": 84.21,
+      "emendas": 46612
+    },
+    "ciclo": {
+      "empenho_liquidacao": 49.0,
+      "liquidacao_pagamento": 3.0,
+      "empenho_pagamento": 65.0
+    },
+    "p90_empenho_pagamento_dias": 332.0,
+    "planos_por_situacao": [
+      {
+        "resultado_acao": "Aguardando conclusão",
+        "registros": 812,
+        "valor": "517595348.00"
+      },
+      {
+        "resultado_acao": "Ciente (regular)",
+        "registros": 53176,
+        "valor": "33944903865.00"
+      },
+      {
+        "resultado_acao": "Impedido",
+        "registros": 5002,
+        "valor": "3208804705.00"
+      }
+    ],
+    "parcerias_com_prazo_vencido": {
+      "registros": 31693,
+      "valor": "19951135263.00"
+    },
+    "primeiro_pagamento_por_coorte": [
+      {
+        "coorte": 2020,
+        "meses": 1,
+        "elegiveis": 6154,
+        "receberam": 1720,
+        "taxa": 27.95
+      },
+      {
+        "coorte": 2020,
+        "meses": 3,
+        "elegiveis": 4740,
+        "receberam": 792,
+        "taxa": 16.71
+      },
+      {
+        "coorte": 2020,
+        "meses": 6,
+        "elegiveis": 3948,
+        "receberam": 998,
+        "taxa": 25.28
+      },
+      {
+        "coorte": 2020,
+        "meses": 9,
+        "elegiveis": 2950,
+        "receberam": 408,
+        "taxa": 13.83
+      },
+      {
+        "coorte": 2020,
+        "meses": 12,
+        "elegiveis": 2542,
+        "receberam": 667,
+        "taxa": 26.24
+      },
+      {
+        "coorte": 2020,
+        "meses": 18,
+        "elegiveis": 1560,
+        "receberam": 139,
+        "taxa": 8.91
+      },
+      {
+        "coorte": 2020,
+        "meses": 24,
+        "elegiveis": 1238,
+        "receberam": 126,
+        "taxa": 10.18
+      },
+      {
+        "coorte": 2021,
+        "meses": 1,
+        "elegiveis": 5554,
+        "receberam": 3418,
+        "taxa": 61.54
+      },
+      {
+        "coorte": 2021,
+        "meses": 3,
+        "elegiveis": 3473,
+        "receberam": 1871,
+        "taxa": 53.87
+      },
+      {
+        "coorte": 2021,
+        "meses": 6,
+        "elegiveis": 1602,
+        "receberam": 392,
+        "taxa": 24.47
+      },
+      {
+        "coorte": 2021,
+        "meses": 9,
+        "elegiveis": 1210,
+        "receberam": 208,
+        "taxa": 17.19
+      },
+      {
+        "coorte": 2021,
+        "meses": 12,
+        "elegiveis": 1002,
+        "receberam": 119,
+        "taxa": 11.88
+      },
+      {
+        "coorte": 2021,
+        "meses": 18,
+        "elegiveis": 718,
+        "receberam": 81,
+        "taxa": 11.28
+      },
+      {
+        "coorte": 2021,
+        "meses": 24,
+        "elegiveis": 569,
+        "receberam": 77,
+        "taxa": 13.53
+      },
+      {
+        "coorte": 2022,
+        "meses": 1,
+        "elegiveis": 5198,
+        "receberam": 3082,
+        "taxa": 59.29
+      },
+      {
+        "coorte": 2022,
+        "meses": 3,
+        "elegiveis": 2390,
+        "receberam": 812,
+        "taxa": 33.97
+      },
+      {
+        "coorte": 2022,
+        "meses": 6,
+        "elegiveis": 1578,
+        "receberam": 392,
+        "taxa": 24.84
+      },
+      {
+        "coorte": 2022,
+        "meses": 9,
+        "elegiveis": 1186,
+        "receberam": 457,
+        "taxa": 38.53
+      },
+      {
+        "coorte": 2022,
+        "meses": 12,
+        "elegiveis": 729,
+        "receberam": 154,
+        "taxa": 21.12
+      },
+      {
+        "coorte": 2022,
+        "meses": 18,
+        "elegiveis": 483,
+        "receberam": 52,
+        "taxa": 10.77
+      },
+      {
+        "coorte": 2022,
+        "meses": 24,
+        "elegiveis": 393,
+        "receberam": 27,
+        "taxa": 6.87
+      },
+      {
+        "coorte": 2023,
+        "meses": 1,
+        "elegiveis": 5066,
+        "receberam": 3551,
+        "taxa": 70.09
+      },
+      {
+        "coorte": 2023,
+        "meses": 3,
+        "elegiveis": 2165,
+        "receberam": 1332,
+        "taxa": 61.52
+      },
+      {
+        "coorte": 2023,
+        "meses": 6,
+        "elegiveis": 833,
+        "receberam": 280,
+        "taxa": 33.61
+      },
+      {
+        "coorte": 2023,
+        "meses": 9,
+        "elegiveis": 553,
+        "receberam": 155,
+        "taxa": 28.03
+      },
+      {
+        "coorte": 2023,
+        "meses": 12,
+        "elegiveis": 398,
+        "receberam": 71,
+        "taxa": 17.84
+      },
+      {
+        "coorte": 2023,
+        "meses": 18,
+        "elegiveis": 268,
+        "receberam": 65,
+        "taxa": 24.25
+      },
+      {
+        "coorte": 2023,
+        "meses": 24,
+        "elegiveis": 182,
+        "receberam": 18,
+        "taxa": 9.89
+      },
+      {
+        "coorte": 2024,
+        "meses": 1,
+        "elegiveis": 4956,
+        "receberam": 2158,
+        "taxa": 43.54
+      },
+      {
+        "coorte": 2024,
+        "meses": 3,
+        "elegiveis": 3030,
+        "receberam": 900,
+        "taxa": 29.7
+      },
+      {
+        "coorte": 2024,
+        "meses": 6,
+        "elegiveis": 2130,
+        "receberam": 1150,
+        "taxa": 53.99
+      },
+      {
+        "coorte": 2024,
+        "meses": 9,
+        "elegiveis": 980,
+        "receberam": 348,
+        "taxa": 35.51
+      },
+      {
+        "coorte": 2024,
+        "meses": 12,
+        "elegiveis": 632,
+        "receberam": 204,
+        "taxa": 32.28
+      },
+      {
+        "coorte": 2024,
+        "meses": 18,
+        "elegiveis": 342,
+        "receberam": 43,
+        "taxa": 12.57
+      },
+      {
+        "coorte": 2024,
+        "meses": 24,
+        "elegiveis": 100,
+        "receberam": 11,
+        "taxa": 11.0
+      },
+      {
+        "coorte": 2025,
+        "meses": 1,
+        "elegiveis": 4126,
+        "receberam": 2568,
+        "taxa": 62.24
+      },
+      {
+        "coorte": 2025,
+        "meses": 3,
+        "elegiveis": 2162,
+        "receberam": 1284,
+        "taxa": 59.39
+      },
+      {
+        "coorte": 2025,
+        "meses": 6,
+        "elegiveis": 878,
+        "receberam": 319,
+        "taxa": 36.33
+      },
+      {
+        "coorte": 2025,
+        "meses": 9,
+        "elegiveis": 231,
+        "receberam": 69,
+        "taxa": 29.87
+      },
+      {
+        "coorte": 2025,
+        "meses": 12,
+        "elegiveis": 51,
+        "receberam": 9,
+        "taxa": 17.65
+      },
+      {
+        "coorte": 2026,
+        "meses": 1,
+        "elegiveis": 2954,
+        "receberam": 1691,
+        "taxa": 57.24
+      },
+      {
+        "coorte": 2026,
+        "meses": 3,
+        "elegiveis": 866,
+        "receberam": 297,
+        "taxa": 34.3
+      },
+      {
+        "coorte": 2026,
+        "meses": 6,
+        "elegiveis": 8,
+        "receberam": 0,
+        "taxa": 0.0
+      }
+    ],
+    "primeiro_pagamento": [
+      {
+        "meses": 1,
+        "elegiveis": 34008,
+        "receberam": 18188,
+        "taxa": 53.48
+      },
+      {
+        "meses": 3,
+        "elegiveis": 18826,
+        "receberam": 7288,
+        "taxa": 38.71
+      },
+      {
+        "meses": 6,
+        "elegiveis": 10977,
+        "receberam": 3531,
+        "taxa": 32.17
+      },
+      {
+        "meses": 9,
+        "elegiveis": 7110,
+        "receberam": 1645,
+        "taxa": 23.14
+      },
+      {
+        "meses": 12,
+        "elegiveis": 5354,
+        "receberam": 1224,
+        "taxa": 22.86
+      },
+      {
+        "meses": 18,
+        "elegiveis": 3371,
+        "receberam": 380,
+        "taxa": 11.27
+      },
+      {
+        "meses": 24,
+        "elegiveis": 2482,
+        "receberam": 259,
+        "taxa": 10.44
+      }
+    ]
+  },
+  "delta": {
+    "bronze": {
+      "apoiamento": "00000000000000000000",
+      "convenios": "00000000000000000000",
+      "documentos": "00000000000000000000",
+      "emendas": "00000000000000000000",
+      "parcerias": "00000000000000000000",
+      "plano_parcerias": "00000000000000000000",
+      "plano_transf_esp": "00000000000000000000",
+      "por_favorecido": "00000000000000000000"
+    },
+    "silver": {
+      "apoiamento": "00000000000000000000",
+      "convenio": "00000000000000000000",
+      "documento": "00000000000000000000",
+      "emenda": "00000000000000000000",
+      "parceria": "00000000000000000000",
+      "plano_te": "00000000000000000000"
+    },
+    "quarentena": {
+      "apoiamento": "00000000000000000000",
+      "convenio": "00000000000000000000",
+      "documento": "00000000000000000000",
+      "emenda": "00000000000000000000",
+      "parceria": "00000000000000000000",
+      "plano_te": "00000000000000000000"
+    },
+    "gold": {
+      "coorte_curva": "00000000000000000000",
+      "dim_calendario": "00000000000000000000",
+      "dim_emenda": "00000000000000000000",
+      "dim_uf": "00000000000000000000",
+      "fato_apoio": "00000000000000000000",
+      "fato_documento": "00000000000000000000",
+      "fato_emenda_prazo": "00000000000000000000",
+      "fato_execucao": "00000000000000000000",
+      "fato_parceria": "00000000000000000000",
+      "fato_plano_te": "00000000000000000000",
+      "parametros": "00000000000000000000",
+      "qualidade_regras": "00000000000000000000"
+    }
+  },
+  "versoes": {
+    "apache-airflow": "2.10.5",
+    "pyspark": "3.5.3",
+    "duckdb": "1.4.3",
+    "delta_spark": "3.2.1"
+  },
+  "origens_sha256": {
+    "2020_ApoiamentoEmendasParlamentares.zip": "5f7852800f369b2735f6d0fe678a7ed1bf8b369fb3a4b33b35e2e6fc536bc454",
+    "2020_EmendasParlamentaresPorDocumento.zip": "dab34dab27b096a00b3ae91204bfc2223ffccdb587ac7bd54473c9734e845e41",
+    "2021_ApoiamentoEmendasParlamentares.zip": "0b0e7da5f38d1e883bfb20873b04ba27f5a9e22ddcfcfd247f96823230df12c4",
+    "2021_EmendasParlamentaresPorDocumento.zip": "e861fb4d3eb486d6009affb8ff190524410e710cea0a2ef15f5bd83dba79e603",
+    "2022_ApoiamentoEmendasParlamentares.zip": "a18cb2a4e415a9c04b97d7ce13d5f743811dfd91ff3ba1a3e07dced5298670af",
+    "2022_EmendasParlamentaresPorDocumento.zip": "df35871974ad943ade1aee33c38936fbac766d5d5880037ab97b050713eacf7f",
+    "2023_ApoiamentoEmendasParlamentares.zip": "f72559373f6640d24429da3a2f916a8d5104d017911db58cfd07333c50b798a7",
+    "2023_EmendasParlamentaresPorDocumento.zip": "33c6f15bf5acafa8d50deb725a2a1ed7d05806575267003e62ef3241f15ec59b",
+    "2024_ApoiamentoEmendasParlamentares.zip": "e2f712d5139042208facb5d33cbd703ab70e226e32056003d44aacc3814a6aa7",
+    "2024_EmendasParlamentaresPorDocumento.zip": "4d50a9c8e62bf1feeafdc100eaf63e1f7edcb41cedfb2f66f9803d3df1892088",
+    "2025_ApoiamentoEmendasParlamentares.zip": "0c3de46d4ff5e1a9fc4e3eda29568cd76362f995c4b3d3bd6da4f7158d89b2eb",
+    "2025_EmendasParlamentaresPorDocumento.zip": "089f9ed627531e2f18e7e5f2e2f501be2629876a962248d920670f8130f162bd",
+    "2026_ApoiamentoEmendasParlamentares.zip": "2ff29190b190af99afd695931a70215f60f2127d0e0bc98000deeec761eabbd9",
+    "2026_EmendasParlamentaresPorDocumento.zip": "44df6c66238c6f6d0f9ed2956956f4234b886bf4789057ac74c3c2327f3069c7",
+    "EmendasParlamentares (1).zip": "ad1075230ce3c3f3b908fa03e7fa38d25c0f597d6f32ebd367389cfd5b9215b4"
+  },
+  "anos_documentos": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "anos_apoiamento": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "data_referencia": "2026-11-12",
+  "controle_silver": {
+    "apoiamento": {
+      "entrada": 106440,
+      "aprovadas": 106440,
+      "quarentena": 0
+    },
+    "convenio": {
+      "entrada": 85416,
+      "aprovadas": 85416,
+      "quarentena": 0
+    },
+    "documento": {
+      "entrada": 3606728,
+      "aprovadas": 3606728,
+      "quarentena": 0
+    },
+    "emenda": {
+      "entrada": 94929,
+      "aprovadas": 94929,
+      "quarentena": 0
+    },
+    "parceria": {
+      "entrada": 86213,
+      "aprovadas": 86176,
+      "quarentena": 37
+    },
+    "plano_te": {
+      "entrada": 58990,
+      "aprovadas": 58990,
+      "quarentena": 0
+    }
+  },
+  "divergencias": [],
+  "aprovado": true
+}
